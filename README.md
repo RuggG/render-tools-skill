@@ -4,16 +4,18 @@ A Claude Code skill for deploying, monitoring, and debugging [Render](https://re
 
 ## Installation
 
-### Option 1: Clone to your project's `.claude/skills/` directory
+### Option 1: Project-level
 
 ```bash
-git clone https://github.com/RuggG/render-tools-skill.git .claude/skills/render-tools
+git clone https://github.com/RuggG/render-tools-skill.git
+cp -r render-tools-skill/render-tools .claude/skills/
 ```
 
-### Option 2: Clone globally
+### Option 2: Global
 
 ```bash
-git clone https://github.com/RuggG/render-tools-skill.git ~/.claude/skills/render-tools
+git clone https://github.com/RuggG/render-tools-skill.git
+cp -r render-tools-skill/render-tools ~/.claude/skills/
 ```
 
 ## Prerequisites
